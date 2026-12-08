@@ -1,0 +1,280 @@
+/* ==========================================================================
+   ASTRO TERMINAL LOOK
+   Imported only when site_theme is "astro" (see assets/css/main.scss).
+   ========================================================================== */
+
+/* Monospace runs wide, so hold one base size at every breakpoint */
+html {
+  font-size: 15px;
+}
+
+body {
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--term-bright);
+}
+
+/* Masthead
+   ========================================================================== */
+
+.masthead,
+.masthead__menu-item,
+.greedy-nav,
+.greedy-nav button {
+  background: var(--term-panel);
+}
+
+.greedy-nav .masthead__menu-item--file a {
+  color: var(--term-yellow);
+}
+
+.greedy-nav .visible-links li:first-child a {
+  color: var(--global-text-color);
+}
+
+.term-user { color: var(--term-green); }
+.term-path { color: var(--term-blue); }
+
+/* Prompt lines
+   ========================================================================== */
+
+.prompt {
+  margin: 0 0 0.8em;
+  font-size: 1rem;
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+
+.page__content h2.prompt {
+  margin-top: 2.8em;
+  padding: 0;
+  border: 0;
+  font-size: 1rem;
+}
+
+.prompt__sign { color: var(--term-green); }
+.prompt__cmd  { color: var(--term-cyan); }
+.prompt__file { color: var(--term-yellow); }
+.prompt__dir  { color: var(--term-blue); }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.page__title {
+  font-size: 1.7rem;
+  line-height: 1.25;
+}
+
+/* Home page
+   ========================================================================== */
+
+.greeting {
+  font-size: 2.5rem;
+}
+
+.greeting__name {
+  color: var(--term-blue);
+}
+
+.cursor {
+  display: inline-block;
+  width: 0.55em;
+  height: 1em;
+  margin-left: 0.15em;
+  vertical-align: -0.12em;
+  background: var(--term-green);
+  animation: blink 1.1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor { animation: none; }
+}
+
+/* The markdown "Currently" list, drawn like a YAML file */
+.page__content h2#currently + ul {
+  margin-left: 0;
+  padding-left: 1.4em;
+  border-left: 1px solid var(--global-border-color);
+  list-style: none;
+
+  strong {
+    display: inline-block;
+    min-width: 10em;
+    color: var(--term-red);
+    font-weight: 400;
+    text-transform: lowercase;
+  }
+
+  // On phones, put each value under its label
+  @media (max-width: 600px) {
+    strong {
+      display: block;
+    }
+  }
+}
+
+.page--home .page__content p strong {
+  color: var(--term-orange);
+}
+
+/* Project listing
+   ========================================================================== */
+
+.term-projects {
+  border-top: 1px solid var(--global-border-color);
+}
+
+.term-projects a.term-project {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2em 1.3em;
+  padding: 1em 0.6em;
+  border-bottom: 1px solid var(--global-border-color);
+  color: var(--global-text-color);
+  text-decoration: none;
+}
+
+.term-project__year {
+  flex: 0 0 3em;
+  color: var(--term-orange);
+}
+
+.term-project__main {
+  flex: 1 1 20em;
+}
+
+.term-project__slug,
+.term-project__title,
+.term-project__excerpt {
+  display: block;
+}
+
+.term-project__slug {
+  color: var(--term-blue);
+  font-weight: 500;
+}
+
+.term-project__title {
+  color: var(--term-bright);
+}
+
+.term-project__excerpt {
+  margin-top: 0.4em;
+  font-size: 0.9rem;
+}
+
+.term-project__stack {
+  color: var(--term-purple);
+  font-size: 0.87rem;
+}
+
+.term-projects a.term-project:hover,
+.term-projects a.term-project:focus-visible {
+  // TODO(human): decide what a project row does when you point at it
+}
+
+/* Sidebar
+   ========================================================================== */
+
+.sidebar {
+  .author__avatar img {
+    padding: 0;
+    border: 1px solid var(--global-border-color);
+    border-radius: 0;
+  }
+
+  .author__name {
+    font-size: 1.15rem;
+  }
+
+  .author__bio {
+    color: var(--term-purple);
+    font-size: 0.87rem;
+  }
+
+  p, li,
+  .author__urls a {
+    font-size: 0.87rem;
+  }
+
+  .author__urls a {
+    color: var(--term-cyan);
+    text-transform: lowercase;
+  }
+
+  .author__desktop {
+    color: var(--term-dim);
+  }
+
+  // The stock "Follow" menu arrow is hard-coded white
+  .author__urls:after {
+    border-color: var(--global-bg-color) transparent;
+  }
+
+  @include breakpoint($large) {
+    .author__urls i {
+      display: none;
+    }
+  }
+}
+
+/* Dates, lists of posts, footer
+   ========================================================================== */
+
+.page__meta time,
+.page__date time {
+  color: var(--term-orange);
+}
+
+.page__meta,
+.page__date,
+.archive__item-excerpt {
+  font-size: 0.87rem;
+}
+
+.archive__item-title {
+  font-size: 1.1rem;
+}
+
+.page__footer-follow li {
+  text-transform: lowercase;
+}
+
+/* Long-form writing is easier to read in a proportional font */
+.page--prose .page__content {
+  font-family: "IBM Plex Sans", -apple-system, sans-serif;
+  font-size: 1.12rem;
+}
+
+/* Code blocks
+   ========================================================================== */
+
+div.highlighter-rouge:before,
+figure.highlight:before {
+  background-color: var(--global-thead-color);
+}
+
+.highlight {
+  span { color: var(--global-code-text-color); }
+
+  .c, .cm, .c1, .cs, .cp { color: var(--term-dim); }
+  .k, .kd, .kn, .kp, .kr { color: var(--term-purple); }
+  .kt, .nc, .nn          { color: var(--term-yellow); }
+  .s, .s1, .s2, .sb, .sc, .sd, .se, .sh, .si, .sx { color: var(--term-green); }
+  .m, .mi, .mf, .mh, .mo, .mb, .kc { color: var(--term-orange); }
+  .nf, .fm               { color: var(--term-blue); }
+  .nb, .o, .ow           { color: var(--term-cyan); }
+  .err, .gr              { color: var(--term-red); }
+}

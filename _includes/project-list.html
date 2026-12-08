@@ -1,0 +1,14 @@
+{%- comment -%}
+  Projects as a folder listing, newest first. Pass excerpt=true to add each
+  project's one-line summary. Keep the HTML unindented (see prompt.html).
+{%- endcomment -%}
+{%- assign projects = site.portfolio | sort: "year" | reverse -%}
+<div class="term-projects">
+{% for project in projects %}
+<a class="term-project" href="{{ site.baseurl }}{{ project.url }}">
+<span class="term-project__year">{{ project.year }}</span>
+<span class="term-project__main"><span class="term-project__slug">{{ project.slug }}/</span><span class="term-project__title">{{ project.title }}</span>{% if include.excerpt %}<span class="term-project__excerpt">{{ project.excerpt | markdownify | strip_html }}</span>{% endif %}</span>
+<span class="term-project__stack">{{ project.stack }}</span>
+</a>
+{%- endfor %}
+</div>

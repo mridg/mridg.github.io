@@ -3,11 +3,17 @@ layout: archive
 title: "Projects"
 permalink: /portfolio/
 author_profile: true
+prompt_cmd: "ls -l"
+prompt_dir: "projects/"
 ---
 
 {% include base_path %}
 
+{% if site.site_theme == "astro" %}
+{% include project-list.html excerpt=true %}
+{% else %}
 {% assign projects = site.portfolio | sort: "year" | reverse %}
 {% for post in projects %}
   {% include archive-single.html %}
 {% endfor %}
+{% endif %}

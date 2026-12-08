@@ -7,11 +7,14 @@
 # NOTE that only one of the CV options should be selected, the first is for the
 #      Markdown formatted page while the second is generated using JSON.
 
+# "term" is the label the "astro" theme shows instead of the title.
 main:
   - title: "Projects"
+    term: "projects/"
     url: /portfolio/
 
   - title: "Writing"
+    term: "writing/"
     url: /writing/
 
   # - title: "Publications"
@@ -24,9 +27,11 @@ main:
   #   url: /teaching/
 
   - title: "Blog Posts"
+    term: "blog_posts/"
     url: /year-archive/
 
   - title: "CV"
+    term: "cv.pdf"
     url: /cv/
 
   # - title: "CV"

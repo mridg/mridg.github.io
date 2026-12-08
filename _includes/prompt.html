@@ -1,0 +1,19 @@
+{%- comment -%}
+  A terminal prompt line, such as "$ cat currently.yml".
+    cmd    command to show (default "cat")
+    file   file name, or use dir for a folder
+    label  if set, the line is a real h2 with this text for screen readers;
+           if not, it is decoration only
+  Other themes get a plain h2 with the label. Keep the HTML unindented:
+  markdown would treat indented output as a code block.
+{%- endcomment -%}
+{%- capture line -%}
+<span class="prompt__sign">$</span> <span class="prompt__cmd">{{ include.cmd | default: "cat" }}</span> {% if include.dir %}<span class="prompt__dir">{{ include.dir }}</span>{% else %}<span class="prompt__file">{{ include.file }}</span>{% endif %}
+{%- endcapture -%}
+{%- if site.site_theme != "astro" -%}
+{%- if include.label %}<h2 id="{{ include.label | slugify }}">{{ include.label }}</h2>{% endif -%}
+{%- elsif include.label -%}
+<h2 class="prompt" id="{{ include.label | slugify }}"><span aria-hidden="true">{{ line }}</span><span class="sr-only">{{ include.label }}</span></h2>
+{%- else -%}
+<div class="prompt" aria-hidden="true">{{ line }}</div>
+{%- endif -%}

@@ -8,7 +8,8 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # the available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "astro" # the available themes options are "astro", "default", "air", "sunrise", "mint", "dirt" and "contrast"
+terminal_user            : "mridulla@purdue" # prompt shown in the header by the "astro" theme
 title                    : "Mridulla Ganesh"
 title_separator          : "-"
 name                     : &name "Mridulla Ganesh"
