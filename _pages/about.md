@@ -7,17 +7,17 @@ redirect_from:
   - /about.html
 ---
 
-Hi! My name is Mridulla Ganesh and I'm a senior in Computer Engineering at Purdue University. I love learning about complex systems and their interactions, all the way from silicon to software! I've worked on building test systems for CPUs at AMD, studied datacenter network congestion with Dr. Xiaoqi Chen, and emulators to understand hardware-software interactions. For more details about my work, check out my [Projects](/portfolio/).
+Hi! My name is Mridulla Ganesh and I'm a senior studying Computer Engineering at Purdue University. I love learning about complex systems and their interactions, all the way from silicon to software! I've worked on building test systems for CPUs at AMD, studied datacenter network congestion with Dr. Xiaoqi Chen, and emulators to understand hardware-software interactions. For more details about my work, check out my [Projects](/portfolio/).
 
 ## Currently
 
 - **Studying:** Computer Engineering, Purdue University — B.S. 2027
-- **Working:** Product Development Co-Op, AMD — Austin, TX
+- **Working:** Product Development Engineer @ AMD — Austin, TX
 - **Researching:** AI network performance, with Dr. Xiaoqi Chen
 - **Interested in:** networks · hardware design · embedded systems · test systems
 
 ## Outside of Tech
-I recently started running (thanks Austin) and aiming to run a half marathon by next year! I also want to get better at playing [Chess](https://www.chess.com/member/modulooo), which has been a long time goal of mine that I've never made much progress on. 
+I recently started running (thanks Austin) and aiming to run a half marathon by next year! I also want to get better at playing [Chess](https://www.chess.com/member/modulooo), which has been a long time goal of mine that I've only just gotten back into.
 
 ## What's Next?
 I'm currently looking at Full Time Roles, Graduate School Opportunities or Research Collaborations in computer systems and architecture, after I graduate in **May 2027**.
