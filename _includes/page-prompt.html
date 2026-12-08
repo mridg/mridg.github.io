@@ -1,0 +1,16 @@
+{%- comment -%}
+  The prompt line above a page title. A page can set prompt_cmd plus
+  prompt_file or prompt_dir; otherwise it is worked out from the page.
+{%- endcomment -%}
+{%- if site.site_theme == "astro" -%}
+{%- if page.prompt_file or page.prompt_dir -%}
+{%- include prompt.html cmd=page.prompt_cmd file=page.prompt_file dir=page.prompt_dir -%}
+{%- elsif page.collection -%}
+{%- assign folder = page.collection | replace: "portfolio", "projects" | replace: "posts", "blog_posts" -%}
+{%- assign path = folder | append: "/" | append: page.slug | append: ".md" -%}
+{%- include prompt.html file=path -%}
+{%- else -%}
+{%- assign path = page.title | slugify | append: ".md" -%}
+{%- include prompt.html file=path -%}
+{%- endif -%}
+{%- endif -%}

@@ -1,0 +1,48 @@
+/* ==========================================================================
+   ASTRO THEME, light
+   Darker shades of the AstroDark hues, readable on a near-white background.
+   ========================================================================== */
+
+/* Color codes used for the theme */
+$gray                       : #5c606b;
+$dark-gray                  : #35383f;
+$darker-gray                : #15171b;
+$light-gray                 : #d3d5db;
+$lighter-gray               : #ecedf0;
+
+/* Color codes used for the site */
+$danger-color               : #b3262f;
+$info-color                 : #0b5fa5;
+$notice-color               : #5c606b;
+$success-color              : #3b6b18;
+$warning-color              : #8f4e00;
+
+:root {
+    --global-base-color                 : #35383f;
+    --global-bg-color                   : #fafafa;
+    --global-footer-bg-color            : #ecedf0;
+    --global-border-color               : #d3d5db;
+    --global-dark-border-color          : #d3d5db;
+    --global-code-background-color      : #f0f1f3;
+    --global-code-text-color            : #15171b;
+    --global-fig-caption-color          : #5c606b;
+    --global-link-color                 : #00695f;
+    --global-link-color-hover           : #15171b;
+    --global-link-color-visited         : #00695f;
+    --global-masthead-link-color        : #0b5fa5;
+    --global-masthead-link-color-hover  : #15171b;
+    --global-text-color                 : #35383f;
+    --global-text-color-light           : #5c606b;
+    --global-thead-color                : #ecedf0;
+
+    --term-panel                        : #ecedf0;
+    --term-bright                       : #15171b;
+    --term-dim                          : #5c606b;
+    --term-red                          : #b3262f;
+    --term-orange                       : #8f4e00;
+    --term-yellow                       : #755800;
+    --term-green                        : #3b6b18;
+    --term-cyan                         : #00695f;
+    --term-blue                         : #0b5fa5;
+    --term-purple                       : #82309a;
+}

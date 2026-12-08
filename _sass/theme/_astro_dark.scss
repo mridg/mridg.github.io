@@ -1,0 +1,54 @@
+/* ==========================================================================
+   ASTRO THEME, dark
+   Colors from AstroNvim's AstroDark palette (the "syntax" set). The one
+   change: dim text is lighter than AstroDark's comment grey so it stays
+   readable on a web page.
+   ========================================================================== */
+
+/* Shared settings. This file is imported after the light one, so these win. */
+$border-radius              : 0;
+$box-shadow                 : none;
+$global-transition          : all 0.2s ease-in-out;
+$masthead-height            : 62px;
+$navicon-width              : 28px;
+$navicon-height             : 4px;
+$sidebar-link-max-width     : 250px;
+$sidebar-screen-min-width   : 1024px;
+
+/* The whole site is monospace */
+$monospace                  : "IBM Plex Mono", Monaco, Consolas, monospace;
+$sans-serif                 : $monospace;
+$sans-serif-narrow          : $monospace;
+$global-font-family         : $monospace;
+$header-font-family         : $monospace;
+$caption-font-family        : $monospace;
+
+html[data-theme="dark"] {
+    --global-base-color                 : #3a3e47;
+    --global-bg-color                   : #1a1d23;
+    --global-footer-bg-color            : #111317;
+    --global-border-color               : #3a3e47;
+    --global-dark-border-color          : #3a3e47;
+    --global-code-background-color      : #16181d;
+    --global-code-text-color            : #e0e0ee;
+    --global-fig-caption-color          : #898d98;
+    --global-link-color                 : #4ac2b8;
+    --global-link-color-hover           : #e0e0ee;
+    --global-link-color-visited         : #4ac2b8;
+    --global-masthead-link-color        : #5eb7ff;
+    --global-masthead-link-color-hover  : #e0e0ee;
+    --global-text-color                 : #adb0bb;
+    --global-text-color-light           : #898d98;
+    --global-thead-color                : #23272f;
+
+    --term-panel                        : #111317;
+    --term-bright                       : #e0e0ee;
+    --term-dim                          : #898d98;
+    --term-red                          : #ff838b;
+    --term-orange                       : #f5983a;
+    --term-yellow                       : #dfab25;
+    --term-green                        : #87c05f;
+    --term-cyan                         : #4ac2b8;
+    --term-blue                         : #5eb7ff;
+    --term-purple                       : #dd97f1;
+}
